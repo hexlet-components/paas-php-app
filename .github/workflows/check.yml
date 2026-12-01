@@ -43,7 +43,7 @@ jobs:
             libwebp-dev libgmp-dev libsodium-dev libreadline-dev libbz2-dev \
             libpq-dev
 
-      - uses: jdx/mise-action@b44d12e7d0d8ee7461bb893e1b1993500433185b # v5.2.7
+      - uses: jdx/mise-action@924e7c586e33d7d4bae9c14e26c5d22e2beb6e78 # v5.3.0
         with:
           # Новый префикс сбрасывает кеш сборки PHP без pdo_pgsql.
           cache_key_prefix: mise-pgsql
