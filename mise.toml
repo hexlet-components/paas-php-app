@@ -1,6 +1,7 @@
 [tools]
 "aqua:carthage-software/mago" = "latest"
-betterleaks = "latest"
+# Закреплён мажор: во второй версии сменились параметры командной строки
+betterleaks = "2"
 hk = "2"
 jactionlint = "latest"
 lychee = "latest"
